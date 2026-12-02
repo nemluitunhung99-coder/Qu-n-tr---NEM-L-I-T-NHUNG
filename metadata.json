@@ -1,0 +1,6 @@
+{
+  "name": "Quản Trị - NEM LỤI TÚ NHUNG",
+  "description": "Ứng dụng quản lý quỹ, thu chi 3 cơ sở, bảng giá nguyên liệu và danh bạ đầu mối cho hệ thống Nem Lụi Tú Nhung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

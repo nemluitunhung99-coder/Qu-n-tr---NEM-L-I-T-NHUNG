@@ -1,0 +1,534 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tổng quan Quỹ &amp; Dòng tiền — Nem Lụi Tú Nhung</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6836635e5a53d575===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-terracotta': '#9B3A1D',
+        'brand-cream': '#FDF2E9',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#7B2307',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9B3A1D',
+        'light-on-primary-container': '#FFC3B3',
+        'light-secondary': '#865141',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB9A5',
+        'light-on-secondary-container': '#7A4738',
+        'light-tertiary': '#004764',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#006085',
+        'light-on-tertiary-container': '#9CD8FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#241916',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#EAD6D1',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1ED',
+        'light-surface-container': '#FEE9E4',
+        'light-surface-container-high': '#F8E4DF',
+        'light-surface-container-highest': '#F3DED9',
+        'light-on-surface': '#241916',
+        'light-surface-variant': '#FBDCD4',
+        'light-on-surface-variant': '#57423C',
+        'light-outline': '#8A726B',
+        'light-outline-variant': '#DDC0B8',
+        'light-inverse-surface': '#3A2E2A',
+        'light-inverse-on-surface': '#FFEDE8',
+        'light-inverse-primary': '#FFB5A0',
+        'dark-primary': '#FFB5A0',
+        'dark-on-primary': '#5F1500',
+        'dark-primary-container': '#9B3A1D',
+        'dark-on-primary-container': '#FFC3B3',
+        'dark-secondary': '#FCB6A3',
+        'dark-on-secondary': '#4F2417',
+        'dark-secondary-container': '#6D3C2E',
+        'dark-on-secondary-container': '#ECA895',
+        'dark-tertiary': '#8BCFF9',
+        'dark-on-tertiary': '#00344B',
+        'dark-tertiary-container': '#006085',
+        'dark-on-tertiary-container': '#9CD8FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1B110E',
+        'dark-on-background': '#F3DED9',
+        'dark-surface': '#1B110E',
+        'dark-surface-dim': '#1B110E',
+        'dark-surface-bright': '#433633',
+        'dark-surface-container-lowest': '#150C09',
+        'dark-surface-container-low': '#241916',
+        'dark-surface-container': '#281D1A',
+        'dark-surface-container-high': '#332724',
+        'dark-surface-container-highest': '#3E322F',
+        'dark-on-surface': '#F3DED9',
+        'dark-surface-variant': '#57423C',
+        'dark-on-surface-variant': '#DDC0B8',
+        'dark-outline': '#A58B84',
+        'dark-outline-variant': '#57423C',
+        'dark-inverse-surface': '#F3DED9',
+        'dark-inverse-on-surface': '#3A2E2A',
+        'dark-inverse-primary': '#A13F21',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Be Vietnam Pro"', 'sans-serif'],
+        'headline': ['"Be Vietnam Pro"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-surface flex flex-col relative">
+
+    <!-- Sticky App Shell Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant/60 px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md min-w-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDaBB0iudKDU-CL3gM1aqhMXBRo7rN1M_8EygaFOKEJ6qt5mrbInDf3m2ZsRvjoZuanMhQ6oVo-jmDFSBUmodtQHZwgWEjrGWUA1VBWdOFDL4gcTu1ZfaDRuKCaAaI5NzUHS5hP2EXAQaHYVn7ptdjxy9Ym0we596D9gt_YlAxzTv7UAS_Mc9Ah1imX7-4LtYLc_53BpQI6w-aAlbbnVDyd90wuIC97fCx7PlFqP2-2bPmI1zUI1IRYFA" alt="Logo Nem Lụi Tú Nhung" class="w-10 h-10 rounded-md object-cover bg-brand-terracotta shrink-0 border border-light-outline-variant/40" data-stitch-original-src="e7a95c0d6969e9e7===../../uploads/1-007b25.png">
+        <div class="min-w-0">
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Nem Lụi Tú Nhung</p>
+          <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface leading-tight">Quỹ &amp; Dòng tiền</h1>
+        </div>
+      </div>
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Thông báo biến động quỹ" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container shrink-0">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-gutter-lg pt-gutter-lg pb-28 flex flex-col gap-gutter-xl">
+
+      <!-- Period Filter Chips -->
+      <section aria-label="Bộ lọc thời gian" class="flex items-center gap-gutter-sm overflow-x-auto pb-1">
+        <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="period-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change whitespace-nowrap" data-period="today">
+          <span data-design-text-token="label-md">Hôm nay · 01/12</span>
+        </button>
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="period-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low whitespace-nowrap" data-period="week">
+          <span data-design-text-token="label-md">Tuần này</span>
+        </button>
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="period-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low whitespace-nowrap" data-period="month">
+          <span data-design-text-token="label-md">Tháng 12</span>
+        </button>
+      </section>
+
+      <!-- Hero Total Fund Card -->
+      <section aria-label="Tổng quỹ toàn hệ thống">
+        <article data-component-id="card-hero-metric" data-component-type="card" data-component-variant="filled" class="bg-light-primary text-light-on-primary rounded-xl p-gutter-xl flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary-container">Tổng quỹ 3 cơ sở hiện có</span>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary font-label text-label-sm">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">trending_up</span>
+              <span data-design-text-token="label-sm">+12,4%</span>
+            </span>
+          </div>
+
+          <p data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-primary tabular-nums">
+            148.500.000 đ
+          </p>
+
+          <!-- Quỹ đầu tháng summary row -->
+          <div class="flex items-center justify-between gap-gutter-sm bg-light-primary-container/70 rounded-md px-gutter-md py-gutter-sm">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px] text-light-on-primary-container" aria-hidden="true">calendar_today</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">Quỹ đầu tháng:</span>
+              <span id="total-opening-fund" data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary tabular-nums">117.650.000 đ</span>
+            </div>
+            <button id="open-opening-fund-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-on-primary text-light-primary font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-brand-cream shrink-0">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">edit</span>
+              <span data-design-text-token="label-sm">Nhập</span>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-md pt-gutter-md border-t border-light-on-primary/20">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">Tổng thu</span>
+              <span id="hero-inflow" data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary tabular-nums">+45.300.000 đ</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">Tổng chi</span>
+              <span id="hero-outflow" data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary tabular-nums">-14.450.000 đ</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-on-primary/15">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[15px] text-light-on-primary-container" aria-hidden="true">payments</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">TM:</span>
+              <span id="hero-cash" data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary tabular-nums">17.300.000 đ</span>
+            </div>
+            <div class="flex items-center justify-end gap-gutter-xs">
+              <span class="material-symbols-outlined text-[15px] text-light-on-primary-container" aria-hidden="true">account_balance</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">CK:</span>
+              <span id="hero-transfer" data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary tabular-nums">28.000.000 đ</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Net Cash Flow Bar & Quick Action -->
+      <section class="grid grid-cols-1 gap-gutter-md">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Dòng tiền ròng hôm nay</span>
+            <span id="net-cashflow" data-design-text-token="headline-md" class="font-headline text-headline-md text-success tabular-nums">+30.850.000 đ</span>
+          </div>
+          <a href="../ghi-phieu-thu-chi/GhiPhieuThuChi.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-primary-container shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-md">Ghi thu chi</span>
+          </a>
+        </article>
+
+        <!-- Link to Detailed Weekly / Monthly / Yearly Report -->
+        <a href="../bao-cao-chi-tiet/BaoCaoChiTiet.html" class="bg-light-surface-container-low border border-light-outline-variant/60 rounded-lg px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">bar_chart</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Báo cáo Ngày · Tuần · Tháng · Năm</span>
+          </div>
+          <span class="material-symbols-outlined text-[20px] text-light-outline" aria-hidden="true">chevron_right</span>
+        </a>
+      </section>
+
+      <!-- Branch Funds Breakdown -->
+      <section aria-label="Quỹ theo từng cơ sở" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Quỹ từng cơ sở</h2>
+          <a href="../thu-chi-co-so/ThuChiCoSo.html" data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Chi tiết thu chi</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <!-- Branch 1 -->
+          <a href="../thu-chi-co-so/ThuChiCoSo.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <span class="w-9 h-9 rounded-md bg-light-surface-container flex items-center justify-center text-light-primary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">storefront</span>
+                </span>
+                <div class="min-w-0">
+                  <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">CS1 — Cầu Giấy</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Đầu tháng 01/12: <span id="cs1-opening" class="tabular-nums font-label text-light-on-surface">51.920.000 đ</span></p>
+                </div>
+              </div>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums shrink-0 whitespace-nowrap">64.250.000 đ</span>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/40">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-[16px] text-success" aria-hidden="true">arrow_downward</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Thu:</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-success tabular-nums">+18.450.000 đ</span>
+              </div>
+              <div class="flex items-center justify-end gap-gutter-xs">
+                <span class="material-symbols-outlined text-[16px] text-light-error" aria-hidden="true">arrow_upward</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Chi:</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-error tabular-nums">-6.120.000 đ</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-sm bg-light-surface-container-low rounded-md px-gutter-md py-gutter-sm">
+              <div class="flex items-center gap-gutter-xs">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Tiền mặt:</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface tabular-nums">7.250.000 đ</span>
+              </div>
+              <div class="flex items-center justify-end gap-gutter-xs">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">CK:</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface tabular-nums">11.200.000 đ</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Branch 2 -->
+          <a href="../thu-chi-co-so/ThuChiCoSo.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <span class="w-9 h-9 rounded-md bg-light-surface-container flex items-center justify-center text-light-primary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">storefront</span>
+                </span>
+                <div class="min-w-0">
+                  <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">CS2 — Đống Đa</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Đầu tháng 01/12: <span id="cs2-opening" class="tabular-nums font-label text-light-on-surface">41.450.000 đ</span></p>
+                </div>
+              </div>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums shrink-0 whitespace-nowrap">51.800.000 đ</span>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/40">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-[16px] text-success" aria-hidden="true">arrow_downward</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Thu:</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-success tabular-nums">+15.200.000 đ</span>
+              </div>
+              <div class="flex items-center justify-end gap-gutter-xs">
+                <span class="material-symbols-outlined text-[16px] text-light-error" aria-hidden="true">arrow_upward</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Chi:</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-error tabular-nums">-4.850.000 đ</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-sm bg-light-surface-container-low rounded-md px-gutter-md py-gutter-sm">
+              <div class="flex items-center gap-gutter-xs">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Tiền mặt:</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface tabular-nums">5.400.000 đ</span>
+              </div>
+              <div class="flex items-center justify-end gap-gutter-xs">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">CK:</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface tabular-nums">9.800.000 đ</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Branch 3 -->
+          <a href="../thu-chi-co-so/ThuChiCoSo.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <span class="w-9 h-9 rounded-md bg-light-surface-container flex items-center justify-center text-light-primary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">storefront</span>
+                </span>
+                <div class="min-w-0">
+                  <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">CS3 — Bạch Mai</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Đầu tháng 01/12: <span id="cs3-opening" class="tabular-nums font-label text-light-on-surface">24.280.000 đ</span></p>
+                </div>
+              </div>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums shrink-0 whitespace-nowrap">32.450.000 đ</span>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/40">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-[16px] text-success" aria-hidden="true">arrow_downward</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Thu:</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-success tabular-nums">+11.650.000 đ</span>
+              </div>
+              <div class="flex items-center justify-end gap-gutter-xs">
+                <span class="material-symbols-outlined text-[16px] text-light-error" aria-hidden="true">arrow_upward</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Chi:</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-error tabular-nums">-3.480.000 đ</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-sm bg-light-surface-container-low rounded-md px-gutter-md py-gutter-sm">
+              <div class="flex items-center gap-gutter-xs">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Tiền mặt:</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface tabular-nums">4.650.000 đ</span>
+              </div>
+              <div class="flex items-center justify-end gap-gutter-xs">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">CK:</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface tabular-nums">7.000.000 đ</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Price Alert Banner -->
+      <section aria-label="Cảnh báo nguyên liệu">
+        <a href="../gia-nguyen-lieu/GiaNguyenLieu.html" class="bg-warning-container text-on-warning-container rounded-lg p-gutter-lg flex items-center justify-between gap-gutter-md border border-warning/20">
+          <div class="flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-[22px] shrink-0" aria-hidden="true">warning</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">2 nguyên liệu tăng giá tuần này</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Thịt nạc vai (+5.000đ/kg), Rau sống (+4.000đ/kg)</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined shrink-0" aria-hidden="true">chevron_right</span>
+        </a>
+      </section>
+
+    </main>
+
+    <!-- Fixed Bottom Navigation Bar (4 Destinations) -->
+    <nav aria-label="Điều hướng chính" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-light-surface-container-lowest border-t border-light-outline-variant/70 px-gutter-sm py-gutter-sm grid grid-cols-4 gap-gutter-xs">
+      <a href="../tong-quan-quy/TongQuanQuy.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md bg-light-surface-container text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">account_balance_wallet</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Tổng quan</span>
+      </a>
+      <a href="../thu-chi-co-so/ThuChiCoSo.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">receipt_long</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Thu chi</span>
+      </a>
+      <a href="../gia-nguyen-lieu/GiaNguyenLieu.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">inventory_2</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Nguyên liệu</span>
+      </a>
+      <a href="../danh-ba-dau-moi/DanhBaDauMoi.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">contacts</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Đầu mối</span>
+      </a>
+    </nav>
+
+    <!-- Interactive Modal: Nhập Quỹ đầu tháng -->
+    <div id="opening-fund-modal" role="dialog" aria-modal="true" aria-labelledby="opening-fund-title" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-end justify-center">
+      <div class="w-full max-w-[390px] bg-light-surface-container-lowest rounded-t-xl p-gutter-xl flex flex-col gap-gutter-lg border-t border-light-outline-variant">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="opening-fund-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Nhập Quỹ đầu tháng</h2>
+          <button id="close-opening-fund-btn" type="button" aria-label="Đóng" class="w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="opening-branch-select" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Chọn cơ sở</label>
+            <select id="opening-branch-select" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-md px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="cs1">CS1 — Cầu Giấy</option>
+              <option value="cs2">CS2 — Đống Đa</option>
+              <option value="cs3">CS3 — Bạch Mai</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="opening-amount-input" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Số quỹ ngày đầu tháng 01/12 (đ)</label>
+            <input id="opening-amount-input" type="text" value="51.920.000" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-md px-gutter-md py-gutter-sm font-headline text-headline-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+        </div>
+
+        <button id="save-opening-fund-btn" type="button" class="w-full py-gutter-md px-gutter-lg rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+          <span data-design-text-token="label-lg">Lưu quỹ đầu tháng</span>
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var dataByPeriod = {
+        today: { inflow: '+45.300.000 đ', outflow: '-14.450.000 đ', net: '+30.850.000 đ', cash: '17.300.000 đ', transfer: '28.000.000 đ' },
+        week: { inflow: '+312.400.000 đ', outflow: '-118.900.000 đ', net: '+193.500.000 đ', cash: '118.200.000 đ', transfer: '194.200.000 đ' },
+        month: { inflow: '+1.240.000.000 đ', outflow: '-498.200.000 đ', net: '+741.800.000 đ', cash: '465.000.000 đ', transfer: '775.000.000 đ' }
+      };
+      var chips = document.querySelectorAll('.period-chip');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          chips.forEach(function (c) {
+            c.setAttribute('aria-pressed', 'false');
+            c.classList.remove('bg-light-primary', 'text-light-on-primary');
+            c.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant');
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant');
+          chip.classList.add('bg-light-primary', 'text-light-on-primary');
+          var d = dataByPeriod[chip.getAttribute('data-period')];
+          if (d) {
+            document.getElementById('hero-inflow').textContent = d.inflow;
+            document.getElementById('hero-outflow').textContent = d.outflow;
+            document.getElementById('net-cashflow').textContent = d.net;
+            document.getElementById('hero-cash').textContent = d.cash;
+            document.getElementById('hero-transfer').textContent = d.transfer;
+          }
+        });
+      });
+
+      var openingFunds = { cs1: 51920000, cs2: 41450000, cs3: 24280000 };
+      var modal = document.getElementById('opening-fund-modal');
+      var openBtn = document.getElementById('open-opening-fund-btn');
+      var closeBtn = document.getElementById('close-opening-fund-btn');
+      var saveBtn = document.getElementById('save-opening-fund-btn');
+      var branchSelect = document.getElementById('opening-branch-select');
+      var amountInput = document.getElementById('opening-amount-input');
+
+      function formatVND(num) {
+        return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.') + ' đ';
+      }
+
+      if (openBtn && modal) {
+        openBtn.addEventListener('click', function () {
+          var b = branchSelect.value;
+          amountInput.value = openingFunds[b].toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+          modal.classList.remove('hidden');
+        });
+      }
+      if (closeBtn && modal) {
+        closeBtn.addEventListener('click', function () {
+          modal.classList.add('hidden');
+        });
+      }
+      if (branchSelect) {
+        branchSelect.addEventListener('change', function () {
+          var b = branchSelect.value;
+          amountInput.value = openingFunds[b].toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+        });
+      }
+      if (saveBtn) {
+        saveBtn.addEventListener('click', function () {
+          var b = branchSelect.value;
+          var raw = parseInt(amountInput.value.replace(/\D/g, ''), 10) || 0;
+          openingFunds[b] = raw;
+          document.getElementById(b + '-opening').textContent = formatVND(raw);
+          var total = openingFunds.cs1 + openingFunds.cs2 + openingFunds.cs3;
+          document.getElementById('total-opening-fund').textContent = formatVND(total);
+          modal.classList.add('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

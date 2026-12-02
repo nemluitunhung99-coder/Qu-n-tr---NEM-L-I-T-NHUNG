@@ -1,0 +1,362 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danh bạ Đầu mối — Nem Lụi Tú Nhung</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6836635e5a53d575===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-terracotta': '#9B3A1D',
+        'brand-cream': '#FDF2E9',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#7B2307',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9B3A1D',
+        'light-on-primary-container': '#FFC3B3',
+        'light-secondary': '#865141',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB9A5',
+        'light-on-secondary-container': '#7A4738',
+        'light-tertiary': '#004764',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#006085',
+        'light-on-tertiary-container': '#9CD8FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#241916',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#EAD6D1',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1ED',
+        'light-surface-container': '#FEE9E4',
+        'light-surface-container-high': '#F8E4DF',
+        'light-surface-container-highest': '#F3DED9',
+        'light-on-surface': '#241916',
+        'light-surface-variant': '#FBDCD4',
+        'light-on-surface-variant': '#57423C',
+        'light-outline': '#8A726B',
+        'light-outline-variant': '#DDC0B8',
+        'light-inverse-surface': '#3A2E2A',
+        'light-inverse-on-surface': '#FFEDE8',
+        'light-inverse-primary': '#FFB5A0',
+        'dark-primary': '#FFB5A0',
+        'dark-on-primary': '#5F1500',
+        'dark-primary-container': '#9B3A1D',
+        'dark-on-primary-container': '#FFC3B3',
+        'dark-secondary': '#FCB6A3',
+        'dark-on-secondary': '#4F2417',
+        'dark-secondary-container': '#6D3C2E',
+        'dark-on-secondary-container': '#ECA895',
+        'dark-tertiary': '#8BCFF9',
+        'dark-on-tertiary': '#00344B',
+        'dark-tertiary-container': '#006085',
+        'dark-on-tertiary-container': '#9CD8FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1B110E',
+        'dark-on-background': '#F3DED9',
+        'dark-surface': '#1B110E',
+        'dark-surface-dim': '#1B110E',
+        'dark-surface-bright': '#433633',
+        'dark-surface-container-lowest': '#150C09',
+        'dark-surface-container-low': '#241916',
+        'dark-surface-container': '#281D1A',
+        'dark-surface-container-high': '#332724',
+        'dark-surface-container-highest': '#3E322F',
+        'dark-on-surface': '#F3DED9',
+        'dark-surface-variant': '#57423C',
+        'dark-on-surface-variant': '#DDC0B8',
+        'dark-outline': '#A58B84',
+        'dark-outline-variant': '#57423C',
+        'dark-inverse-surface': '#F3DED9',
+        'dark-inverse-on-surface': '#3A2E2A',
+        'dark-inverse-primary': '#A13F21',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Be Vietnam Pro"', 'sans-serif'],
+        'headline': ['"Be Vietnam Pro"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-surface flex flex-col relative">
+
+    <!-- Sticky App Shell Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant/60 px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md min-w-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDaBB0iudKDU-CL3gM1aqhMXBRo7rN1M_8EygaFOKEJ6qt5mrbInDf3m2ZsRvjoZuanMhQ6oVo-jmDFSBUmodtQHZwgWEjrGWUA1VBWdOFDL4gcTu1ZfaDRuKCaAaI5NzUHS5hP2EXAQaHYVn7ptdjxy9Ym0we596D9gt_YlAxzTv7UAS_Mc9Ah1imX7-4LtYLc_53BpQI6w-aAlbbnVDyd90wuIC97fCx7PlFqP2-2bPmI1zUI1IRYFA" alt="Logo Nem Lụi Tú Nhung" class="w-10 h-10 rounded-md object-cover bg-brand-terracotta shrink-0 border border-light-outline-variant/40" data-stitch-original-src="e7a95c0d6969e9e7===../../uploads/1-007b25.png">
+        <div class="min-w-0">
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Nem Lụi Tú Nhung</p>
+          <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface leading-tight">Danh bạ Đầu mối</h1>
+        </div>
+      </div>
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Thông báo lịch giao hàng" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container shrink-0">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-gutter-lg pt-gutter-lg pb-28 flex flex-col gap-gutter-lg">
+
+      <!-- Searchbar -->
+      <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" onsubmit="return false;" class="w-full relative flex items-center bg-light-surface-container-lowest border border-light-outline-variant rounded-full px-gutter-md py-gutter-sm focus-within:border-light-primary focus-within:ring-1 focus-within:ring-light-primary">
+        <span class="material-symbols-outlined text-light-outline text-[20px] mr-gutter-sm" aria-hidden="true">search</span>
+        <input id="supplier-search" type="search" aria-label="Tìm đầu mối" placeholder="Tìm tên đầu mối, số điện thoại, mặt hàng..." class="w-full bg-transparent border-none p-0 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:ring-0">
+      </form>
+
+      <!-- Supplier Count Header -->
+      <div class="flex items-center justify-between">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">5 đầu mối đang hợp tác</h2>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Giao 3 cơ sở</span>
+      </div>
+
+      <!-- Supplier Action Cards -->
+      <section aria-label="Danh sách đầu mối" id="supplier-list" class="flex flex-col gap-gutter-md">
+
+        <!-- Supplier 1 -->
+        <article data-name="lò thịt sạch minh tâm anh tâm nạc vai mỡ gáy" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="sup-item bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Lò Thịt Sạch Minh Tâm</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Anh Tâm · 0912 348 567</p>
+            </div>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm shrink-0">Thịt &amp; Mỡ</span>
+          </header>
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Chuyên nạc vai xay, mỡ gáy tươi 05:00 sáng</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">Công nợ chốt Thứ 7 hàng tuần</p>
+          </div>
+          <footer class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/40">
+            <a href="tel:0912348567" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">call</span>
+              <span data-design-text-token="label-md">Gọi ngay</span>
+            </a>
+            <button type="button" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-full bg-light-surface-container-high text-light-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-highest">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-md">Nhắn Zalo</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Supplier 2 -->
+        <article data-name="vườn rau sạch đông anh chị hoa rau sống xà lách sả tỏi ớt" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="sup-item bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Vườn Rau Sạch Đông Anh</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Chị Hoa · 0987 654 321</p>
+            </div>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm shrink-0">Rau củ</span>
+          </header>
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Rau sống, xà lách, sả cây, tỏi ớt giao 06:00 sáng</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Thanh toán chuyển khoản cuối ngày</p>
+          </div>
+          <footer class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/40">
+            <a href="tel:0987654321" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">call</span>
+              <span data-design-text-token="label-md">Gọi ngay</span>
+            </a>
+            <button type="button" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-full bg-light-surface-container-high text-light-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-highest">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-md">Nhắn Zalo</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Supplier 3 -->
+        <article data-name="cơ sở bánh tráng cô lan bún" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="sup-item bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Cơ sở Bánh Tráng Cô Lan</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Cô Lan · 0904 112 889</p>
+            </div>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm shrink-0">Bánh tráng</span>
+          </header>
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Bánh tráng cuốn dẻo, bún tươi giao 2 ngày/lần</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Thanh toán tiền mặt tại cơ sở</p>
+          </div>
+          <footer class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/40">
+            <a href="tel:0904112889" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">call</span>
+              <span data-design-text-token="label-md">Gọi ngay</span>
+            </a>
+            <button type="button" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-full bg-light-surface-container-high text-light-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-highest">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-md">Nhắn Zalo</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Supplier 4 -->
+        <article data-name="kho than bao bì hùng phát anh hùng xiên tre" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="sup-item bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface text-balance">Kho Than Hùng Phát</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Anh Hùng · 0978 223 410</p>
+            </div>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm shrink-0">Than &amp; Bao bì</span>
+          </header>
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Than không khói, xiên tre, hộp mang về · Giao 2h</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">Công nợ chốt cuối tháng</p>
+          </div>
+          <footer class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/40">
+            <a href="tel:0978223410" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">call</span>
+              <span data-design-text-token="label-md">Gọi ngay</span>
+            </a>
+            <button type="button" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-full bg-light-surface-container-high text-light-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-highest">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-md">Nhắn Zalo</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Supplier 5 -->
+        <article data-name="đại lý gia vị thành đạt chú đạt nước mắm tương đậu" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="sup-item bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Đại Lý Gia Vị Thành Đạt</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Chú Đạt · 0936 778 902</p>
+            </div>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm shrink-0">Gia vị</span>
+          </header>
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Nước mắm cốt, tương đậu phộng · Giao Thứ 2 &amp; 5</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Thanh toán chuyển khoản khi nhận</p>
+          </div>
+          <footer class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/40">
+            <a href="tel:0936778902" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">call</span>
+              <span data-design-text-token="label-md">Gọi ngay</span>
+            </a>
+            <button type="button" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-full bg-light-surface-container-high text-light-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-highest">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-md">Nhắn Zalo</span>
+            </button>
+          </footer>
+        </article>
+
+      </section>
+
+    </main>
+
+    <!-- Fixed Bottom Navigation Bar (4 Destinations) -->
+    <nav aria-label="Điều hướng chính" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-light-surface-container-lowest border-t border-light-outline-variant/70 px-gutter-sm py-gutter-sm grid grid-cols-4 gap-gutter-xs">
+      <a href="../tong-quan-quy/TongQuanQuy.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">account_balance_wallet</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Tổng quan</span>
+      </a>
+      <a href="../thu-chi-co-so/ThuChiCoSo.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">receipt_long</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Thu chi</span>
+      </a>
+      <a href="../gia-nguyen-lieu/GiaNguyenLieu.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">inventory_2</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Nguyên liệu</span>
+      </a>
+      <a href="../danh-ba-dau-moi/DanhBaDauMoi.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md bg-light-surface-container text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">contacts</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Đầu mối</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      var input = document.getElementById('supplier-search');
+      var items = document.querySelectorAll('.sup-item');
+      if (input) {
+        input.addEventListener('input', function (e) {
+          var q = e.target.value.trim().toLowerCase();
+          items.forEach(function (item) {
+            if (!q || item.getAttribute('data-name').indexOf(q) !== -1) {
+              item.classList.remove('hidden');
+            } else {
+              item.classList.add('hidden');
+            }
+          });
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
